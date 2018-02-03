@@ -1,0 +1,91 @@
+# Basic programming 
+**Focus area** Campus placement Java subjective programming
+**Planned time** 6h (3h*2 sessions)
+* Introduction
+  * Platform Independent
+  * JDK, JRE,JVM
+* Writing to console
+* Variable declaration
+* Reserved words
+* Data types
+* Flow control(If else, switch and loops)
+* Reading from console
+* Arrays
+* String
+* First set of java programs
+
+## Advanced Programming (Design and develop Logic/Algorithm)
+**Planned time** 6h (3h*2 sessions)
+* Searching
+  * Linear search
+  * Binary search
+* Sorting
+  * Bubble sort
+  * Selection sort
+* Second set of java programs
+
+## OOPS - part 1
+**Focus Area** Campus placements Java MCQs and Interview)
+
+* Classes and Objects(instances)
+  * Variables(Static, instance and local)
+  * Memory allocation - heap, stack
+  * Constructors
+  * Packages
+
+* Access modifiers
+  * public, private, protected, default
+
+* 4 pillars of OOPS
+  * Encapsulation - data hiding
+  * Abstraction
+    * Abstract class
+    * Interface
+  * Inheritance
+  * Polymorphism
+    * Method overloading
+    * Method overriding
+  * Concepts or key take aways
+    * Code reusability
+    * Code maintenance 
+
+* Access specifiers
+  * abstract, static, final
+  * transient, volatile, strictfp and synchronized
+
+* Exception handling
+  * Exception class and throwable interface
+  * try... catch.. finally.. blocks
+  * Custom exception 
+    * Exception
+    * throwable
+  * Exception propagation / chaining
+
+* Collection API
+  * List
+  * Set
+  * Map
+  * Utility classes
+    * Collections 
+    * Arrays
+  * Comparator and Comparable interfaces
+  * java lang package
+  * Object class
+    * hashCode()
+    * equals()
+    * toString()
+
+* Multi threading
+  * runnable interface
+  * Thread class
+  * synchronization
+    * synchronized method
+    * synchronized block
+
+* JDBC(Data base) - How to add libraries/external jars
+
+
+* String, Buffer and Builder
+
+* Enum
+* control flow(static and instance control flow), type casting
