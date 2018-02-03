@@ -1,6 +1,8 @@
 # Basic programming 
 **Focus area** Campus placement Java subjective programming
-**Planned time** 6h (3h*2 sessions)
+
+**Planned time** 6h (3h * 2 sessions)
+
 * Introduction
   * Platform Independent
   * JDK, JRE,JVM
@@ -14,8 +16,11 @@
 * String
 * First set of java programs
 
-## Advanced Programming (Design and develop Logic/Algorithm)
-**Planned time** 6h (3h*2 sessions)
+# Advanced Programming (Design and develop Logic/Algorithm)
+**Focus area** Campus placement Java subjective programming
+
+**Planned time** 6h (3h * 2 sessions)
+
 * Searching
   * Linear search
   * Binary search
@@ -24,8 +29,10 @@
   * Selection sort
 * Second set of java programs
 
-## OOPS - part 1
-**Focus Area** Campus placements Java MCQs and Interview)
+# OOPS - part 1
+**Focus Area** Campus placements Java MCQs and Interview
+
+**Planned time** TBD
 
 * Classes and Objects(instances)
   * Variables(Static, instance and local)
@@ -48,6 +55,11 @@
   * Concepts or key take aways
     * Code reusability
     * Code maintenance 
+
+# OOPS - part 2
+**Focus Area** Campus placements Java MCQs and Interview
+
+**Planned time** TBD
 
 * Access specifiers
   * abstract, static, final
@@ -82,10 +94,7 @@
     * synchronized method
     * synchronized block
 
+# Misc topics below will be covered if time permits
 * JDBC(Data base) - How to add libraries/external jars
-
-
 * String, Buffer and Builder
-
 * Enum
-* control flow(static and instance control flow), type casting
