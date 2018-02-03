@@ -16,7 +16,7 @@
 * String
 * First set of java programs
 
-# Advanced Programming (Design and develop Logic/Algorithm)
+# Advanced Programming (Design and develop Logic)
 **Focus area** Campus placement Java subjective programming
 
 **Planned time** 6h (3h * 2 sessions)
