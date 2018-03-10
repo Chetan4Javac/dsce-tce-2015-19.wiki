@@ -4,14 +4,14 @@
 **Planned time** 6h (3h * 2 sessions)
 
 * Introduction
-  * Platform Independent
-  * JDK, JRE,JVM
-* Writing to console
-* Variable declaration
-* Reserved words
-* Data types
-* Flow control(If else, switch and loops)
-* Reading from console
+  * Platform Independent **_Done_**
+  * JDK, JRE,JVM **_Done_**
+* Writing to console **_Done_**
+* Variable declaration **_Done_**
+* Reserved words **_Done_**
+* Data types **_Done_**
+* Flow control(If else, switch and loops) **_Done_**
+* Reading from console **_Done_**
 * Arrays
 * String
 * First set of java programs
