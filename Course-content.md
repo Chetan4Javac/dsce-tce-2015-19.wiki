@@ -12,9 +12,9 @@
 * Data types **_Done_**
 * Flow control(If else, switch and loops) **_Done_**
 * Reading from console **_Done_**
-* Arrays
-* String
-* First set of java programs
+* Arrays **_Done_**
+* String **_Done_**
+* First set of java programs **_Done_**
 
 # Advanced Programming (Design and develop Logic)
 **Focus area** Campus placement Java subjective programming
@@ -22,12 +22,12 @@
 **Planned time** 6h (3h * 2 sessions)
 
 * Searching
-  * Linear search
-  * Binary search
+  * Linear search **_Done_**
+  * Binary search **_Done_**
 * Sorting
-  * Bubble sort
-  * Selection sort
-* Second set of java programs
+  * Bubble sort **_Done_**
+  * Selection sort **_H/W_**
+* Second set of java programs **_H/W_**
 
 # OOPS - part 1
 **Focus Area** Campus placements Java MCQs and Interview
@@ -35,26 +35,26 @@
 **Planned time** TBD
 
 * Classes and Objects(instances)
-  * Variables(Static, instance and local)
+  * Variables(Static, instance and local) **_Done_**
   * Memory allocation - heap, stack
-  * Constructors
-  * Packages
+  * Constructors  **_Done_**
+  * Packages  **_Done_**
 
 * Access modifiers
-  * public, private, protected, default
+  * public, private, protected, default  **_Done_**
 
 * 4 pillars of OOPS
-  * Encapsulation - data hiding
+  * Encapsulation - data hiding  **_Done_**
   * Abstraction
-    * Abstract class
-    * Interface
-  * Inheritance
+    * Abstract class  **_Done_**
+    * Interface **_Done_**
+  * Inheritance **_Done_**
   * Polymorphism
-    * Method overloading
-    * Method overriding
+    * Method overloading  **_Done_**
+    * Method overriding **_Done_**
   * Concepts or key take aways
-    * Code reusability
-    * Code maintenance 
+    * Code reusability **_Done_**
+    * Code maintenance  **_In progress_**
 
 # OOPS - part 2
 **Focus Area** Campus placements Java MCQs and Interview
@@ -62,8 +62,8 @@
 **Planned time** TBD
 
 * Access specifiers
-  * abstract, static, final
-  * transient, volatile, strictfp and synchronized
+  * abstract, static, final **_Done_**
+  * transient, volatile, strictfp and synchronized **_Pending_**
 
 * Exception handling
   * Exception class and throwable interface
