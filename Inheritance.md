@@ -1,5 +1,3 @@
-## Inheritance
-
 In OOPS paradigm inheritance addresses **generalization** and **specialization** of classes along with **code re usability**:
 
 Consider classes as below:
