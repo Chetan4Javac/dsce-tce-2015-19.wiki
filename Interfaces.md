@@ -38,7 +38,7 @@ Interface looks like a class but it is not a class.Interface is declared by usin
                   }
 
 Output:
-                   implementation of method1
+                    implementation of method1
 
 
 NOTE: class implements interface but an interface extends another interface.
