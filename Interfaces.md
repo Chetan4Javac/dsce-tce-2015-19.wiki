@@ -22,13 +22,13 @@ Interface looks like a class but it is not a class.Interface is declared by usin
                       */
                      public void method1()
                   {
-	            System.out.println("implementation of method1");
+	             System.out.println("implementation of method1");
                   }
-                    public void method2()
+                     public void method2()
                   {
-	           System.out.println("implementation of method2");
+	             System.out.println("implementation of method2");
                   }
-                    public static void main(String arg[])
+                     public static void main(String arg[])
                   {
 	             MyInterface obj = new Demo();
 	             obj.method1();
